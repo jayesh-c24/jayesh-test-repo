@@ -60,3 +60,5 @@ def hard_bug_schedule_reminder(
     reminders = scheduled_reminders.setdefault(user_id, [])
     reminders.append({"run_at": when, "message": message})
     reminders.sort(key=lambda item: item["run_at"])
+
+    print(scheduled_reminders)
